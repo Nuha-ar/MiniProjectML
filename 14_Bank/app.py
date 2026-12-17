@@ -10,8 +10,14 @@ st.set_page_config(
 
 
 @st.cache_resource
+import os
+import joblib
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 def muat_model():
-    return joblib.load("model_terbaik.pkl")
+    path_model = os.path.join(BASE_DIR, "model_terbaik.pkl")
+    return joblib.load(path_model)
 
 
 @st.cache_data

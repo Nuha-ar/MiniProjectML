@@ -1,0 +1,117 @@
+{
+  "model_name": "SVM",
+  "f1_test": 0.3766,
+  "numerik": {
+    "age": {
+      "min": 19,
+      "max": 87,
+      "median": 39
+    },
+    "balance": {
+      "min": -3313,
+      "max": 71188,
+      "median": 444
+    },
+    "day": {
+      "min": 1,
+      "max": 31,
+      "median": 16
+    },
+    "campaign": {
+      "min": 1,
+      "max": 50,
+      "median": 2
+    },
+    "pdays": {
+      "min": -1,
+      "max": 871,
+      "median": -1
+    },
+    "previous": {
+      "min": 0,
+      "max": 25,
+      "median": 0
+    }
+  },
+  "kategorikal": {
+    "job": [
+      "management",
+      "blue-collar",
+      "technician",
+      "admin.",
+      "services",
+      "retired",
+      "self-employed",
+      "entrepreneur",
+      "unemployed",
+      "housemaid",
+      "student",
+      "unknown"
+    ],
+    "marital": [
+      "married",
+      "single",
+      "divorced"
+    ],
+    "education": [
+      "secondary",
+      "tertiary",
+      "primary",
+      "unknown"
+    ],
+    "default": [
+      "no",
+      "yes"
+    ],
+    "housing": [
+      "yes",
+      "no"
+    ],
+    "loan": [
+      "no",
+      "yes"
+    ],
+    "contact": [
+      "cellular",
+      "unknown",
+      "telephone"
+    ],
+    "month": [
+      "may",
+      "jul",
+      "aug",
+      "jun",
+      "nov",
+      "apr",
+      "feb",
+      "jan",
+      "oct",
+      "sep",
+      "mar",
+      "dec"
+    ],
+    "poutcome": [
+      "unknown",
+      "failure",
+      "other",
+      "success"
+    ]
+  },
+  "urutan_kolom": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "balance",
+    "housing",
+    "loan",
+    "contact",
+    "day",
+    "month",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome"
+  ]
+}

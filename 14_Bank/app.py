@@ -83,6 +83,29 @@ st.caption(
 # 6. FORM INPUT DATA NASABAH
 # ==================================================
 
+
+# ==================================================
+# 6. FORM INPUT DATA NASABAH
+# ==================================================
+
+NAMA_FITUR = {
+    "age": "Usia Nasabah (tahun)",
+    "job": "Jenis Pekerjaan",
+    "marital": "Status Pernikahan",
+    "education": "Tingkat Pendidikan",
+    "default": "Memiliki Kredit Bermasalah",
+    "balance": "Saldo Rata-rata Rekening",
+    "housing": "Memiliki Pinjaman Perumahan",
+    "loan": "Memiliki Pinjaman Pribadi",
+    "contact": "Jenis Komunikasi",
+    "day": "Hari Kontak Terakhir",
+    "month": "Bulan Kontak Terakhir",
+    "campaign": "Jumlah Kontak Kampanye Saat Ini",
+    "pdays": "Jarak sejak Kontak Kampanye Sebelumnya (hari)",
+    "previous": "Jumlah Kontak Kampanye Sebelumnya",
+    "poutcome": "Hasil Kampanye Sebelumnya"
+}
+
 nilai_input = {}
 
 with st.form("form_prediksi"):
@@ -97,27 +120,9 @@ with st.form("form_prediksi"):
         wadah = kolom_kiri if i % 2 == 0 else kolom_kanan
 
         label = NAMA_FITUR.get(
-    nama,
-    nama.replace("_", " ").capitalize()
-)
-        
-        NAMA_FITUR = {
-    "age": "Usia Nasabah (tahun)",
-    "job": "Jenis Pekerjaan",
-    "marital": "Status Pernikahan",
-    "education": "Tingkat Pendidikan",
-    "default": "Memiliki Kredit Bermasalah",
-    "balance": "Saldo Rekening",
-    "housing": "Memiliki Pinjaman Perumahan",
-    "loan": "Memiliki Pinjaman Pribadi",
-    "contact": "Jenis Komunikasi",
-    "day": "Hari Kontak",
-    "month": "Bulan Kontak",
-    "campaign": "Jumlah Kontak Kampanye Saat Ini",
-    "pdays": "Jarak Hari dari Kontak Sebelumnya",
-    "previous": "Jumlah Kontak Kampanye Sebelumnya",
-    "poutcome": "Hasil Kampanye Sebelumnya"
-}
+            nama,
+            nama.replace("_", " ").capitalize()
+        )
 
         if nama in info["numerik"]:
 

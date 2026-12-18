@@ -96,7 +96,28 @@ with st.form("form_prediksi"):
 
         wadah = kolom_kiri if i % 2 == 0 else kolom_kanan
 
-        label = nama.replace("_", " ").capitalize()
+        label = NAMA_FITUR.get(
+    nama,
+    nama.replace("_", " ").capitalize()
+)
+        
+        NAMA_FITUR = {
+    "age": "Usia Nasabah (tahun)",
+    "job": "Jenis Pekerjaan",
+    "marital": "Status Pernikahan",
+    "education": "Tingkat Pendidikan",
+    "default": "Memiliki Kredit Bermasalah",
+    "balance": "Saldo Rekening",
+    "housing": "Memiliki Pinjaman Perumahan",
+    "loan": "Memiliki Pinjaman Pribadi",
+    "contact": "Jenis Komunikasi",
+    "day": "Hari Kontak",
+    "month": "Bulan Kontak",
+    "campaign": "Jumlah Kontak Kampanye Saat Ini",
+    "pdays": "Jarak Hari dari Kontak Sebelumnya",
+    "previous": "Jumlah Kontak Kampanye Sebelumnya",
+    "poutcome": "Hasil Kampanye Sebelumnya"
+}
 
         if nama in info["numerik"]:
 
